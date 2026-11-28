@@ -269,3 +269,24 @@ BEGIN
   WHERE n.convocatoria = 1 AND a.id_grupo IS NOT NULL
 -- ... (resto de la solución bloqueado)</code></pre></div>
 </details>
+
+## Ejercicio S6.12
+
+**Dar y quitar un permiso.** Se ejecuta sobre PostgreSQL, no sobre el instituto de SQLite (el rol `lector` ya existe). Crea una tabla `clientes` (`id` clave primaria, `nombre`). Da a `lector` permiso para **leer** `clientes` (con todo lo que haga falta para que de verdad pueda) y después **quítaselo**. Comprueba, consultando `information_schema.role_table_grants`, qué privilegios le quedan a `lector` sobre `clientes` (debe no quedar ninguno).
+
+**Resultado esperado:**
+
+| privilege_type |
+|---|
+
+*0 filas*
+
+<details class="sol" data-key="sql/u06/S6.12">
+<summary>Solución modelo (bloqueada)</summary>
+<div class="sol-body"><p class="sol-aviso">🔒 La solución completa está bloqueada. Esto es solo un ejemplo de cómo empieza:</p><pre><code>CREATE TABLE clientes (
+  id     INTEGER PRIMARY KEY,
+  nombre TEXT NOT NULL
+);
+GRANT USAGE ON SCHEMA public TO lector;
+-- ... (resto de la solución bloqueado)</code></pre></div>
+</details>

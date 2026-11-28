@@ -89,6 +89,7 @@ nav:
       - "6.4 Transacciones": u06/04-transacciones.md
       - "6.5 WITH y ventanas": u06/05-with-ventanas.md
       - "6.6 Triggers": u06/06-triggers.md
+      - "6.7 Permisos: GRANT y REVOKE": u06/07-permisos.md
       - "S6 Ejercicios": u06/ejercicios.md
   - "U7 · Bases de datos no relacionales":
       - u07/index.md

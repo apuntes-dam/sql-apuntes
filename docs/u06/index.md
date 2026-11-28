@@ -18,6 +18,7 @@ Con lo anterior ya puedes consultar y modificar casi cualquier base de datos. Es
 4. [Transacciones](04-transacciones.md)
 5. [WITH y funciones de ventana](05-with-ventanas.md)
 6. [Triggers](06-triggers.md)
+7. [Permisos: GRANT y REVOKE](07-permisos.md)
 
 ## Antes de empezar: qué debes dominar
 
@@ -25,7 +26,7 @@ Con lo anterior ya puedes consultar y modificar casi cualquier base de datos. Es
 
 ## Ejercicios de la unidad
 
-Hay [11 ejercicios](ejercicios.md) de esta unidad.
+Hay [12 ejercicios](ejercicios.md) de esta unidad.
 
 ## Antes de pasar a los ejercicios
 

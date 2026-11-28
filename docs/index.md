@@ -25,7 +25,7 @@ Apuntes y ejercicios para aprender **SQL**, el lenguaje de las bases de datos re
 | [U3 · Crear y modificar datos](u03/index.md) | `CREATE TABLE`, restricciones, `INSERT`, `UPDATE`, `DELETE`, `ALTER` y `DROP` |
 | [U4 · Varias tablas](u04/index.md) | `JOIN`, `LEFT JOIN`, `UNION`, `INTERSECT`, `EXCEPT` y el álgebra relacional |
 | [U5 · Agrupar y subconsultas](u05/index.md) | `COUNT`, `SUM`, `AVG`, `GROUP BY`, `HAVING` y subconsultas |
-| [U6 · SQL avanzado](u06/index.md) | `CASE`, vistas, índices, transacciones, `WITH`, funciones de ventana y *triggers* |
+| [U6 · SQL avanzado](u06/index.md) | `CASE`, vistas, índices, transacciones, `WITH`, funciones de ventana, *triggers* y permisos (`GRANT`/`REVOKE`) |
 | [U7 · Bases de datos no relacionales](u07/index.md) | Bases **no relacionales** (NoSQL): documentos, clave-valor, columnas y grafos; en qué se diferencian de las relacionales y cuándo usar cada una |
 | [Diferencias entre motores](diferencias.md) | Qué cambia entre SQLite, MySQL, PostgreSQL y Oracle |
 | [Chuleta de SQL](chuleta.md) | Las sentencias más usadas en una página |

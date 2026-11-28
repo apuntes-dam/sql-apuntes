@@ -151,3 +151,49 @@ CREATE TABLE huespedes (
 );
 -- ... (resto de la solución bloqueado)</code></pre></div>
 </details>
+
+## Ejercicio S2.7
+
+**Cuentas bancarias.** Un banco tiene **cuentas** (número de cuenta y titular). Hay dos tipos: **cuentas de ahorro** (con un interés) y **cuentas corrientes** (con un descubierto permitido). Una cuenta es de un tipo o del otro, nunca las dos a la vez. Escribe las tablas (generalización/especialización, una tabla por cada subtipo).
+
+**Resultado esperado:**
+
+| tabla |
+|---|
+| cuentas |
+| cuentas_ahorro |
+| cuentas_corriente |
+
+*3 filas*
+
+<details class="sol" data-key="sql/u02/S2.7">
+<summary>Solución modelo (bloqueada)</summary>
+<div class="sol-body"><p class="sol-aviso">🔒 La solución completa está bloqueada. Esto es solo un ejemplo de cómo empieza:</p><pre><code>CREATE TABLE cuentas (
+  numero  INTEGER PRIMARY KEY,
+  titular TEXT NOT NULL
+);
+CREATE TABLE cuentas_ahorro (
+-- ... (resto de la solución bloqueado)</code></pre></div>
+</details>
+
+## Ejercicio S2.8
+
+**Categorías de producto.** Una tienda organiza sus productos en **categorías**, que pueden tener una categoría **«padre»** (por ejemplo, «Portátiles» y «Móviles» son categorías dentro de «Electrónica»). Una categoría principal no tiene padre. Escribe la tabla (relación recursiva).
+
+**Resultado esperado:**
+
+| tabla |
+|---|
+| categorias |
+
+*1 fila*
+
+<details class="sol" data-key="sql/u02/S2.8">
+<summary>Solución modelo (bloqueada)</summary>
+<div class="sol-body"><p class="sol-aviso">🔒 La solución completa está bloqueada. Esto es solo un ejemplo de cómo empieza:</p><pre><code>CREATE TABLE categorias (
+  id       INTEGER PRIMARY KEY,
+  nombre   TEXT NOT NULL,
+  id_padre INTEGER REFERENCES categorias(id)
+);
+-- ... (resto de la solución bloqueado)</code></pre></div>
+</details>

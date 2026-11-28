@@ -21,9 +21,9 @@ Apuntes y ejercicios para aprender **SQL**, el lenguaje de las bases de datos re
 | Unidad | Contenido |
 |---|---|
 | [U1 · Primeros pasos](u01/index.md) | Qué es una base de datos, `SELECT`, `WHERE`, ordenar, limitar y funciones |
-| [U2 · Diseño de bases de datos](u02/index.md) | Modelo entidad-relación, paso a tablas y normalización |
+| [U2 · Diseño de bases de datos](u02/index.md) | Modelo entidad-relación, paso a tablas, normalización y jerarquías |
 | [U3 · Crear y modificar datos](u03/index.md) | `CREATE TABLE`, restricciones, `INSERT`, `UPDATE`, `DELETE`, `ALTER` y `DROP` |
-| [U4 · Varias tablas](u04/index.md) | `JOIN`, `LEFT JOIN`, `UNION`, `INTERSECT` y `EXCEPT` |
+| [U4 · Varias tablas](u04/index.md) | `JOIN`, `LEFT JOIN`, `UNION`, `INTERSECT`, `EXCEPT` y el álgebra relacional |
 | [U5 · Agrupar y subconsultas](u05/index.md) | `COUNT`, `SUM`, `AVG`, `GROUP BY`, `HAVING` y subconsultas |
 | [U6 · SQL avanzado](u06/index.md) | `CASE`, vistas, índices, transacciones, `WITH`, funciones de ventana y *triggers* |
 | [U7 · Bases de datos no relacionales](u07/index.md) | Bases **no relacionales** (NoSQL): documentos, clave-valor, columnas y grafos; en qué se diferencian de las relacionales y cuándo usar cada una |

@@ -312,3 +312,28 @@ JOIN asignaturas s ON s.id = n.id_asignatura
 LEFT JOIN profesores p ON p.id = s.id_profesor
 -- ... (resto de la solución bloqueado)</code></pre></div>
 </details>
+
+## Ejercicio S4.13
+
+**Álgebra a SQL.** Traduce a SQL la expresión **π**<sub>nombre, ciudad</sub>(**σ**<sub>id\_grupo = 2</sub>(alumnos)): nombre y ciudad de los alumnos del grupo con `id` 2, ordenados por nombre.
+
+**Resultado esperado:**
+
+| nombre | ciudad |
+|---|---|
+| Iván | Cádiz |
+| Lola | Málaga |
+| Pablo | Jerez |
+| Sara | Sevilla |
+| Álex | Sevilla |
+
+*5 filas*
+
+<details class="sol" data-key="sql/u04/S4.13">
+<summary>Solución modelo (bloqueada)</summary>
+<div class="sol-body"><p class="sol-aviso">🔒 La solución completa está bloqueada. Esto es solo un ejemplo de cómo empieza:</p><pre><code>SELECT nombre, ciudad
+FROM alumnos
+WHERE id_grupo = 2
+ORDER BY nombre;
+-- ... (resto de la solución bloqueado)</code></pre></div>
+</details>

@@ -14,6 +14,7 @@ Antes de escribir una sola tabla hay que **decidir qué tablas hacen falta** y c
 1. [Entidades y relaciones](01-entidad-relacion.md)
 2. [Del modelo a las tablas](02-del-modelo-a-tablas.md)
 3. [Normalización](03-normalizacion.md)
+4. [Jerarquías y casos especiales](04-jerarquias.md)
 
 ## Antes de empezar: qué debes dominar
 

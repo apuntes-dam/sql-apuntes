@@ -14,6 +14,7 @@ En una base de datos bien diseñada, la información está **repartida en varias
 1. [JOIN](01-join.md)
 2. [LEFT JOIN y otros](02-left-join.md)
 3. [UNION, INTERSECT y EXCEPT](03-conjuntos.md)
+4. [Álgebra relacional: la notación formal](04-algebra-relacional.md)
 
 ## Antes de empezar: qué debes dominar
 

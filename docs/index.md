@@ -1,6 +1,6 @@
 # SQL y bases de datos
 
-Apuntes y ejercicios para aprender **SQL**, el lenguaje de las bases de datos relacionales: desde la primera consulta hasta el diseño de tablas, las uniones, las agrupaciones y las transacciones. Es el complemento de la unidad de **bases de datos** de las webs de [lenguajes](https://apuntes-dam.github.io/apuntes-lenguajes/), donde se usa SQL desde Dart, Java, Kotlin y Python.
+Apuntes y ejercicios para aprender **bases de datos**: desde pensar el diseño con el modelo entidad-relación hasta **SQL**, el lenguaje con el que se consultan, las uniones, las agrupaciones y las transacciones. Es el complemento de la unidad de **bases de datos** de las webs de [lenguajes](https://apuntes-dam.github.io/apuntes-lenguajes/), donde se usa SQL desde Dart, Java, Kotlin y Python.
 
 !!! question "¿Y las bases de datos no relacionales?"
     Esta web trata de las **relacionales** (tablas, filas y SQL), que son las más usadas. Existen también las **no relacionales** (**NoSQL**), que guardan los datos de otra forma: documentos, pares clave-valor, columnas o grafos. La diferencia en una frase: la relacional **reparte los datos en tablas unidas por claves y con un esquema fijo**; la no relacional **suele guardar cada elemento completo y con la forma que necesite**.
@@ -20,8 +20,8 @@ Apuntes y ejercicios para aprender **SQL**, el lenguaje de las bases de datos re
 
 | Unidad | Contenido |
 |---|---|
-| [U1 · Primeros pasos](u01/index.md) | Qué es una base de datos, `SELECT`, `WHERE`, ordenar, limitar y funciones |
-| [U2 · Diseño de bases de datos](u02/index.md) | Modelo entidad-relación, paso a tablas, normalización y jerarquías |
+| [U1 · Diseño de bases de datos](u01/index.md) | Modelo entidad-relación, paso a tablas, normalización y jerarquías |
+| [U2 · Primeros pasos](u02/index.md) | Qué es una base de datos, `SELECT`, `WHERE`, ordenar, limitar y funciones |
 | [U3 · Crear y modificar datos](u03/index.md) | `CREATE TABLE`, restricciones, `INSERT`, `UPDATE`, `DELETE`, `ALTER` y `DROP` |
 | [U4 · Varias tablas](u04/index.md) | `JOIN`, `LEFT JOIN`, `UNION`, `INTERSECT`, `EXCEPT` y el álgebra relacional |
 | [U5 · Agrupar y subconsultas](u05/index.md) | `COUNT`, `SUM`, `AVG`, `GROUP BY`, `HAVING` y subconsultas |
@@ -34,7 +34,7 @@ Apuntes y ejercicios para aprender **SQL**, el lenguaje de las bases de datos re
     Todos los resultados que ves en las páginas se han obtenido **ejecutando el SQL** de verdad sobre **SQLite**, con una base de datos de ejemplo de un instituto (datos ficticios). Donde otros motores (MySQL, PostgreSQL, Oracle) escriben las cosas de otra forma, se indica.
 
 !!! note "Empieza por aquí"
-    Si nunca has escrito una consulta, empieza por [1.1 Bases de datos y SQL](u01/01-bases-de-datos.md): ahí está la base de datos de ejemplo y cómo crearla en tu equipo.
+    Si es la primera vez que te enfrentas a una base de datos, empieza por [1.1 Entidades y relaciones](u01/01-entidad-relacion.md): ahí aprendes a pensar el diseño antes de escribir una sola tabla. Si ya sabes diseñar y solo quieres practicar SQL, salta directamente a [2.1 Bases de datos y SQL](u02/01-bases-de-datos.md): ahí está la base de datos de ejemplo y cómo crearla en tu equipo.
 
 !!! tip "¿Quieres ir más allá?"
     Activa el interruptor **Avanzado** de la cabecera para ver el [material avanzado](avanzado/index.md): ventanas a fondo, recursión, rendimiento, concurrencia y SQL moderno.

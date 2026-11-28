@@ -18,7 +18,7 @@ Hasta ahora cada fila del resultado era una fila de una tabla. Ahora aprenderás
 
 ## Antes de empezar: qué debes dominar
 
-* La [unidad 1](../u01/index.md) (`SELECT`, `WHERE`) y la [unidad 4](../u04/index.md) (`JOIN`).
+* La [unidad 2](../u02/index.md) (`SELECT`, `WHERE`) y la [unidad 4](../u04/index.md) (`JOIN`).
 
 ## Ejercicios de la unidad
 

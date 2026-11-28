@@ -202,7 +202,7 @@ Resultado:
 
 *2 filas*
 
-Es el problema que la [normalización](../u02/03-normalizacion.md) resolvía. Las bases no relacionales **eligen ceder en esto** a cambio de otra cosa (velocidad de lectura, flexibilidad, escala) y **asumen que el programador mantiene la coherencia**.
+Es el problema que la [normalización](../u01/03-normalizacion.md) resolvía. Las bases no relacionales **eligen ceder en esto** a cambio de otra cosa (velocidad de lectura, flexibilidad, escala) y **asumen que el programador mantiene la coherencia**.
 
 ## ACID, BASE y el teorema CAP
 

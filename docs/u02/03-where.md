@@ -1,4 +1,4 @@
-# 1.3 WHERE: filtrar filas
+# 2.3 WHERE: filtrar filas
 
 `WHERE` deja solo las **filas que cumplen una condición**. Va después de `FROM`:
 
@@ -250,4 +250,4 @@ Resultado:
 
 ## Para practicar
 
-Los ejercicios S1.4 a S1.9 de [S1 · Ejercicios](ejercicios.md) practican `WHERE`.
+Los ejercicios S2.4 a S2.9 de [S2 · Ejercicios](ejercicios.md) practican `WHERE`.

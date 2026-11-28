@@ -1,4 +1,4 @@
-# U1 · Primeros pasos con SQL
+# U1 · Diseño de bases de datos
 
 <div class="narrador" data-slug="u01-index" data-voces="mujer:Mujer,hombre:Hombre,hombre2:Hombre 2" data-titulo="Resumen de la unidad 1"></div>
 
@@ -8,23 +8,22 @@
     Después escribes tus primeras consultas con SELECT, filtras filas con WHERE, y ordenas, limitas y aplicas funciones al resultado.
 
 
-**SQL** es el lenguaje con el que se habla con las bases de datos relacionales: sirve para **guardar, consultar, modificar y borrar** información. En esta unidad aprendes qué es una base de datos, conoces la base de datos de ejemplo que se usa en toda la web y escribes tus primeras consultas con `SELECT`.
+Antes de escribir una sola tabla hay que **decidir qué tablas hacen falta** y cómo se relacionan. Un mal diseño provoca datos repetidos, errores difíciles de arreglar y consultas imposibles. En esta unidad aprendes a pensar en **entidades y relaciones**, a convertir ese diseño en **tablas** y a **normalizarlo**.
 
 ## Teoría
 
-1. [Bases de datos y SQL](01-bases-de-datos.md)
-2. [SELECT: pedir datos](02-select.md)
-3. [WHERE: filtrar filas](03-where.md)
-4. [Ordenar, limitar y funciones](04-ordenar-funciones.md)
+1. [Entidades y relaciones](01-entidad-relacion.md)
+2. [Del modelo a las tablas](02-del-modelo-a-tablas.md)
+3. [Normalización](03-normalizacion.md)
+4. [Jerarquías y casos especiales](04-jerarquias.md)
 
 ## Antes de empezar: qué debes dominar
 
-* Saber qué es una tabla, una fila y una columna (se repasa en el primer apartado).
-* Tener a mano una herramienta donde escribir y ejecutar SQL (ver el apartado 1.1).
+* Ninguno: es la primera unidad de la web.
 
 ## Ejercicios de la unidad
 
-Hay [14 ejercicios](ejercicios.md) de esta unidad.
+Hay [6 ejercicios](ejercicios.md) de esta unidad.
 
 ## Antes de pasar a los ejercicios
 

@@ -1,4 +1,4 @@
-# 2.4 Jerarquías y casos especiales
+# 1.4 Jerarquías y casos especiales
 
 Las dos páginas anteriores cubren el caso normal: entidades, relaciones 1:1/1:N/N:M y sus tablas. Hay tres situaciones algo más especiales que aparecen a menudo y conviene saber nombrar.
 
@@ -83,7 +83,7 @@ Más sencilla de consultar (una sola tabla, sin `JOIN`), pero con dos inconvenie
 
 ## Entidades débiles: lo que no puede existir sin su «dueño»
 
-Una **entidad débil** es la que **no tiene sentido por sí sola**, ni identificador propio: solo existe «colgada» de otra entidad (la **fuerte**), y su clave se forma añadiendo algo a la clave de esa entidad. Ya usaste este patrón, sin el nombre, en [2.2](02-del-modelo-a-tablas.md): una **línea de pedido** no existe sin su pedido, y su clave es **la pareja** `(id_pedido, id_producto)`.
+Una **entidad débil** es la que **no tiene sentido por sí sola**, ni identificador propio: solo existe «colgada» de otra entidad (la **fuerte**), y su clave se forma añadiendo algo a la clave de esa entidad. Ya usaste este patrón, sin el nombre, en [1.2](02-del-modelo-a-tablas.md): una **línea de pedido** no existe sin su pedido, y su clave es **la pareja** `(id_pedido, id_producto)`.
 
 Otro ejemplo típico: las **líneas de una factura**. Una línea no tiene un número que la identifique por sí sola de forma global, solo «dentro de su factura»:
 
@@ -205,4 +205,4 @@ Elena no tiene jefe (`id_jefe` es `NULL`): es la raíz de la jerarquía. Este `J
 
 ## Para practicar
 
-Los ejercicios S2.7 y S2.8 de [S2 · Ejercicios](ejercicios.md) practican estos tres casos.
+Los ejercicios S1.7 y S1.8 de [S1 · Ejercicios](ejercicios.md) practican estos tres casos.

@@ -1,4 +1,4 @@
-# 1.2 SELECT: pedir datos
+# 2.2 SELECT: pedir datos
 
 `SELECT` es la sentencia que **lee** datos. Su forma más sencilla es:
 
@@ -169,4 +169,4 @@ Aunque escribes `SELECT` primero, el gestor **trabaja en otro orden**: primero d
 
 ## Para practicar
 
-Los primeros ejercicios de [S1 · Ejercicios](ejercicios.md) usan solo `SELECT`, `DISTINCT` y `LIMIT`.
+Los primeros ejercicios de [S2 · Ejercicios](ejercicios.md) usan solo `SELECT`, `DISTINCT` y `LIMIT`.

@@ -1,11 +1,11 @@
 # A6.2 Columnas de tipo array
 
 !!! info "Para quién es esto"
-    Es material **avanzado y de un solo motor**. Da por sabida la [2.2 Del modelo a las tablas](../../u02/02-del-modelo-a-tablas.md), sobre todo la regla del **atributo multivaluado**.
+    Es material **avanzado y de un solo motor**. Da por sabida la [1.2 Del modelo a las tablas](../../u01/02-del-modelo-a-tablas.md), sobre todo la regla del **atributo multivaluado**.
 
 ## Lo que ya aprendiste, y la excepción de hoy
 
-En [2.2](../../u02/02-del-modelo-a-tablas.md) aprendiste la regla: si un dato puede tener **varios valores a la vez** (los teléfonos de un cliente), se crea **una tabla aparte**, nunca una columna con varios valores metidos dentro. Esa regla sigue siendo la que debes aplicar **por defecto**. PostgreSQL, sin embargo, tiene un tipo de columna que **sí guarda una lista directamente**: el **array**. Existe porque a veces resulta más práctico, pero rompe a propósito esa regla (viola lo que en [2.3](../../u02/03-normalizacion.md) se llamaba la primera forma normal: una celda, un valor).
+En [1.2](../../u01/02-del-modelo-a-tablas.md) aprendiste la regla: si un dato puede tener **varios valores a la vez** (los teléfonos de un cliente), se crea **una tabla aparte**, nunca una columna con varios valores metidos dentro. Esa regla sigue siendo la que debes aplicar **por defecto**. PostgreSQL, sin embargo, tiene un tipo de columna que **sí guarda una lista directamente**: el **array**. Existe porque a veces resulta más práctico, pero rompe a propósito esa regla (viola lo que en [1.3](../../u01/03-normalizacion.md) se llamaba la primera forma normal: una celda, un valor).
 
 ## Crear una columna array
 

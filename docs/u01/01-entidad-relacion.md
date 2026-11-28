@@ -1,4 +1,4 @@
-# 2.1 Entidades y relaciones
+# 1.1 Entidades y relaciones
 
 ## Por qué diseñar antes de crear tablas
 

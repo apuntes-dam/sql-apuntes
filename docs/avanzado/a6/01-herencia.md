@@ -1,11 +1,11 @@
 # A6.1 Herencia de tablas
 
 !!! info "Para quién es esto"
-    Es material **avanzado y de un solo motor**. Da por sabida la [2.4 Jerarquías y casos especiales](../../u02/04-jerarquias.md): esta página hace **lo mismo que ahí**, pero con una sintaxis que PostgreSQL trae de serie en vez de escribirlo tú con `JOIN`.
+    Es material **avanzado y de un solo motor**. Da por sabida la [1.4 Jerarquías y casos especiales](../../u01/04-jerarquias.md): esta página hace **lo mismo que ahí**, pero con una sintaxis que PostgreSQL trae de serie en vez de escribirlo tú con `JOIN`.
 
 ## La idea, en una frase
 
-En [2.4](../../u02/04-jerarquias.md) viste que «un gerente **es un** empleado» se resuelve con una tabla `empleados` y otra tabla `gerentes` enlazada por la misma clave, y que para ver **todos** los empleados (sean gerentes o no) hace falta un `LEFT JOIN`. PostgreSQL deja decir directamente **«la tabla `gerentes` hereda de `empleados`»**, con `INHERITS`, y entonces consultar la tabla general **ya incluye sola** las filas de sus hijas, sin que tengas que escribir el `JOIN`.
+En [1.4](../../u01/04-jerarquias.md) viste que «un gerente **es un** empleado» se resuelve con una tabla `empleados` y otra tabla `gerentes` enlazada por la misma clave, y que para ver **todos** los empleados (sean gerentes o no) hace falta un `LEFT JOIN`. PostgreSQL deja decir directamente **«la tabla `gerentes` hereda de `empleados`»**, con `INHERITS`, y entonces consultar la tabla general **ya incluye sola** las filas de sus hijas, sin que tengas que escribir el `JOIN`.
 
 ## Crear la jerarquía
 
@@ -37,7 +37,7 @@ Resultado:
 
 *2 filas*
 
-`coches` y `motos` **no repiten** las columnas `id`, `marca` y `modelo`: las heredan de `vehiculos`, y además añaden las suyas propias (`puertas`, `cilindrada`). Al consultar `vehiculos`, salen las dos filas **automáticamente** — aunque `vehiculos` en sí misma está vacía: las filas viven en las tablas hijas. Compáralo con el `LEFT JOIN` que tuviste que escribir a mano en [2.4](../../u02/04-jerarquias.md): aquí no hace falta.
+`coches` y `motos` **no repiten** las columnas `id`, `marca` y `modelo`: las heredan de `vehiculos`, y además añaden las suyas propias (`puertas`, `cilindrada`). Al consultar `vehiculos`, salen las dos filas **automáticamente** — aunque `vehiculos` en sí misma está vacía: las filas viven en las tablas hijas. Compáralo con el `LEFT JOIN` que tuviste que escribir a mano en [1.4](../../u01/04-jerarquias.md): aquí no hace falta.
 
 ## Una tabla hija tiene todas sus columnas, las heredadas y las propias
 
@@ -102,20 +102,20 @@ Resultado:
 
 *2 filas*
 
-Las dos filas tienen `id = 1`. Si tu aplicación necesita que el `id` sea único **en toda la jerarquía**, hay que conseguirlo de otra forma (una secuencia compartida que uses tú mismo al insertar, o directamente el patrón de [2.4](../../u02/04-jerarquias.md) con `JOIN`, donde la clave primaria real está en una sola tabla). `INHERITS` comparte **estructura y consultas**, no restricciones entre hermanas.
+Las dos filas tienen `id = 1`. Si tu aplicación necesita que el `id` sea único **en toda la jerarquía**, hay que conseguirlo de otra forma (una secuencia compartida que uses tú mismo al insertar, o directamente el patrón de [1.4](../../u01/04-jerarquias.md) con `JOIN`, donde la clave primaria real está en una sola tabla). `INHERITS` comparte **estructura y consultas**, no restricciones entre hermanas.
 
 ## ¿Cuándo usarlo?
 
-`INHERITS` es poco frecuente en el día a día: la mayoría de proyectos prefieren el patrón portable de [2.4](../../u02/04-jerarquias.md), que funciona igual en cualquier motor y no tiene la trampa de arriba. Donde sí se usa de verdad es para **particionar** una tabla muy grande en trozos más manejables (por ejemplo, una tabla de ventas dividida en una tabla hija por año) — un uso de infraestructura, no de modelado de negocio.
+`INHERITS` es poco frecuente en el día a día: la mayoría de proyectos prefieren el patrón portable de [1.4](../../u01/04-jerarquias.md), que funciona igual en cualquier motor y no tiene la trampa de arriba. Donde sí se usa de verdad es para **particionar** una tabla muy grande en trozos más manejables (por ejemplo, una tabla de ventas dividida en una tabla hija por año) — un uso de infraestructura, no de modelado de negocio.
 
 ## Errores frecuentes
 
 | Error | Cómo evitarlo |
 |---|---|
-| Esperar que esto funcione igual en MySQL o SQL Server | `INHERITS` es de PostgreSQL; en otro motor, usa el patrón de [2.4](../../u02/04-jerarquias.md) |
+| Esperar que esto funcione igual en MySQL o SQL Server | `INHERITS` es de PostgreSQL; en otro motor, usa el patrón de [1.4](../../u01/04-jerarquias.md) |
 | Dar por hecho que el `id` es único en toda la jerarquía | No lo es: cada tabla hija enforcia la suya por separado |
 | Pensar que `vehiculos` guarda copias de las filas | No guarda nada: las filas están en las hijas; `vehiculos` solo las reúne al consultar |
-| Usarlo para un ISA de negocio normal | Para eso, el patrón de [2.4](../../u02/04-jerarquias.md) es más seguro y portable |
+| Usarlo para un ISA de negocio normal | Para eso, el patrón de [1.4](../../u01/04-jerarquias.md) es más seguro y portable |
 
 ## Para practicar
 

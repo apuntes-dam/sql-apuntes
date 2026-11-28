@@ -1,4 +1,4 @@
-# 2.3 Normalización
+# 1.3 Normalización
 
 La **normalización** es un conjunto de reglas para que cada dato se guarde **en un solo sitio** y las tablas estén bien organizadas. Se aplica al **modelo lógico** (las tablas) y evita los problemas de los datos repetidos.
 
@@ -64,7 +64,7 @@ Una tabla está en una **forma normal** cuando cumple unas condiciones; cada una
 |---|---|---|
 | 1 | Ana | 600111222, 956333444 |
 
-✅ Solución: una tabla aparte para los teléfonos (como en [2.2](02-del-modelo-a-tablas.md)).
+✅ Solución: una tabla aparte para los teléfonos (como en [1.2](02-del-modelo-a-tablas.md)).
 
 ### Segunda forma normal (2FN): toda la clave
 
@@ -145,4 +145,4 @@ A veces se **desnormaliza a propósito**: se repite un dato para que las consult
 
 ## Para practicar
 
-El ejercicio S2.5 de [S2 · Ejercicios](ejercicios.md) pide normalizar una tabla.
+El ejercicio S1.5 de [S1 · Ejercicios](ejercicios.md) pide normalizar una tabla.

@@ -48,19 +48,19 @@ markdown_extensions:
   - pymdownx.details
 nav:
   - Inicio: index.md
-  - "U1 · Primeros pasos":
+  - "U1 · Diseño de bases de datos":
       - u01/index.md
-      - "1.1 Bases de datos y SQL": u01/01-bases-de-datos.md
-      - "1.2 SELECT": u01/02-select.md
-      - "1.3 WHERE": u01/03-where.md
-      - "1.4 Ordenar y funciones": u01/04-ordenar-funciones.md
+      - "1.1 Entidades y relaciones": u01/01-entidad-relacion.md
+      - "1.2 Del modelo a las tablas": u01/02-del-modelo-a-tablas.md
+      - "1.3 Normalización": u01/03-normalizacion.md
+      - "1.4 Jerarquías y casos especiales": u01/04-jerarquias.md
       - "S1 Ejercicios": u01/ejercicios.md
-  - "U2 · Diseño de bases de datos":
+  - "U2 · Primeros pasos":
       - u02/index.md
-      - "2.1 Entidades y relaciones": u02/01-entidad-relacion.md
-      - "2.2 Del modelo a las tablas": u02/02-del-modelo-a-tablas.md
-      - "2.3 Normalización": u02/03-normalizacion.md
-      - "2.4 Jerarquías y casos especiales": u02/04-jerarquias.md
+      - "2.1 Bases de datos y SQL": u02/01-bases-de-datos.md
+      - "2.2 SELECT": u02/02-select.md
+      - "2.3 WHERE": u02/03-where.md
+      - "2.4 Ordenar y funciones": u02/04-ordenar-funciones.md
       - "S2 Ejercicios": u02/ejercicios.md
   - "U3 · Crear y modificar datos":
       - u03/index.md

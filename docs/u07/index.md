@@ -18,8 +18,8 @@ Todo lo anterior trata de bases de datos **relacionales**: tablas, filas, claves
 
 ## Antes de empezar: qué debes dominar
 
-* Las unidades [1](../u01/index.md) a [5](../u05/index.md): `SELECT`, `JOIN`, `GROUP BY` y subconsultas.
-* La [unidad 2](../u02/index.md) (diseño y normalización) te ayudará a entender qué se gana y qué se pierde al **no** normalizar.
+* Las unidades [2](../u02/index.md) a [5](../u05/index.md): `SELECT`, `JOIN`, `GROUP BY` y subconsultas.
+* La [unidad 1](../u01/index.md) (diseño y normalización) te ayudará a entender qué se gana y qué se pierde al **no** normalizar.
 
 ## Ejercicios de la unidad
 

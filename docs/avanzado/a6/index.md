@@ -9,8 +9,8 @@ Toda esta web se ejecuta sobre **SQLite**, porque es portable y no necesita inst
 
 ## Antes de empezar: qué debes dominar
 
-* La [2.4 Jerarquías y casos especiales](../../u02/04-jerarquias.md): la generalización/especialización con tablas corrientes.
-* La [2.2 Del modelo a las tablas](../../u02/02-del-modelo-a-tablas.md): por qué un atributo con varios valores se resuelve con una tabla aparte, no con una lista en una columna.
+* La [1.4 Jerarquías y casos especiales](../../u01/04-jerarquias.md): la generalización/especialización con tablas corrientes.
+* La [1.2 Del modelo a las tablas](../../u01/02-del-modelo-a-tablas.md): por qué un atributo con varios valores se resuelve con una tabla aparte, no con una lista en una columna.
 
 ## Ejercicios de la unidad
 

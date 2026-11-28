@@ -1,4 +1,4 @@
-# 1.4 Ordenar, limitar y funciones
+# 2.4 Ordenar, limitar y funciones
 
 ## ORDER BY: ordenar el resultado
 
@@ -208,4 +208,4 @@ Resultado:
 
 ## Para practicar
 
-Los ejercicios S1.8 a S1.14 de [S1 · Ejercicios](ejercicios.md) combinan filtros, orden y funciones.
+Los ejercicios S2.8 a S2.14 de [S2 · Ejercicios](ejercicios.md) combinan filtros, orden y funciones.

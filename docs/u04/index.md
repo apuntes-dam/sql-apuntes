@@ -18,8 +18,8 @@ En una base de datos bien diseñada, la información está **repartida en varias
 
 ## Antes de empezar: qué debes dominar
 
-* La [unidad 1](../u01/index.md): `SELECT`, `WHERE` y `ORDER BY`.
-* Claves primarias y foráneas ([unidad 2](../u02/index.md)).
+* La [unidad 2](../u02/index.md): `SELECT`, `WHERE` y `ORDER BY`.
+* Claves primarias y foráneas ([unidad 1](../u01/index.md)).
 
 ## Ejercicios de la unidad
 

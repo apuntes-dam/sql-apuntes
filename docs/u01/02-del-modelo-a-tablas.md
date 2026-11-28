@@ -1,4 +1,4 @@
-# 2.2 Del modelo a las tablas
+# 1.2 Del modelo a las tablas
 
 Con el modelo entidad-relación hecho, pasar a tablas es **mecánico**: se siguen unas reglas.
 
@@ -183,4 +183,4 @@ Resultado:
 
 ## Para practicar
 
-Los ejercicios S2.1 a S2.4 de [S2 · Ejercicios](ejercicios.md) piden escribir las tablas de un enunciado.
+Los ejercicios S1.1 a S1.4 de [S1 · Ejercicios](ejercicios.md) piden escribir las tablas de un enunciado.

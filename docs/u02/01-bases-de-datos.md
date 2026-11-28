@@ -1,4 +1,4 @@
-# 1.1 Bases de datos y SQL
+# 2.1 Bases de datos y SQL
 
 ## Qué es una base de datos
 

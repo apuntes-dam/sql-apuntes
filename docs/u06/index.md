@@ -22,7 +22,7 @@ Con lo anterior ya puedes consultar y modificar casi cualquier base de datos. Es
 
 ## Antes de empezar: qué debes dominar
 
-* Las unidades [1](../u01/index.md) a [5](../u05/index.md): consultas, `JOIN`, `GROUP BY` y subconsultas.
+* Las unidades [2](../u02/index.md) a [5](../u05/index.md): consultas, `JOIN`, `GROUP BY` y subconsultas.
 
 ## Ejercicios de la unidad
 

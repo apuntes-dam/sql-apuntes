@@ -18,8 +18,8 @@ Hasta ahora has **leído** datos. En esta unidad aprendes a **crear tablas** con
 
 ## Antes de empezar: qué debes dominar
 
-* La [unidad 1](../u01/index.md) (`SELECT` y `WHERE`).
-* La [unidad 2](../u02/index.md) (claves primarias y foráneas), conveniente.
+* La [unidad 2](../u02/index.md) (`SELECT` y `WHERE`).
+* La [unidad 1](../u01/index.md) (claves primarias y foráneas), conveniente.
 
 ## Ejercicios de la unidad
 
